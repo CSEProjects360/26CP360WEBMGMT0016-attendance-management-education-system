@@ -1,0 +1,501 @@
+{
+  "admin": {
+    "email": "admin@example.com",
+    "password": "Admin@123",
+    "displayName": "System Admin",
+    "role": "admin"
+  },
+  "categories": [
+    "Attendance Education Learners",
+    "Attendance Education Instructors",
+    "Attendance Education Course Batches",
+    "Attendance Education Assessments",
+    "Attendance Education Fee Ledgers"
+  ],
+  "departments": [
+    "Academic Admin",
+    "Teacher",
+    "Student Coordinator",
+    "Account Clerk"
+  ],
+  "records": [
+    {
+      "title": "Attendance Education Semester Enrollment File",
+      "description": "Learner Code: AEL-2026-0001 | Name: Aarav Sharma | Category: Attendance Operations | Owner Name: Aarav Sharma",
+      "status": "Active"
+    },
+    {
+      "title": "Attendance Education Scholarship Review List",
+      "description": "Learner Code: AEL-2026-0002 | Name: Diya Patel | Category: Attendance Service | Owner Name: Diya Patel",
+      "status": "Pending Review"
+    },
+    {
+      "title": "Attendance Education Certificate Issue Queue",
+      "description": "Learner Code: AEL-2026-0003 | Name: Rohan Mehta | Category: Attendance Review | Owner Name: Rohan Mehta",
+      "status": "Approved"
+    },
+    {
+      "title": "Attendance Education Class 10 Science Batch",
+      "description": "Learner Code: AEL-2026-0004 | Name: Ananya Rao | Category: Attendance Support | Owner Name: Ananya Rao",
+      "status": "In Progress"
+    },
+    {
+      "title": "Attendance Education Semester Enrollment File",
+      "description": "Learner Code: AEL-2026-0005 | Name: Kabir Singh | Category: Attendance Operations | Owner Name: Kabir Singh",
+      "status": "Closed"
+    },
+    {
+      "title": "Attendance Education Scholarship Review List",
+      "description": "Learner Code: AEL-2026-0006 | Name: Isha Nair | Category: Attendance Service | Owner Name: Isha Nair",
+      "status": "Escalated"
+    },
+    {
+      "title": "Attendance Education Certificate Issue Queue",
+      "description": "Learner Code: AEL-2026-0007 | Name: Arjun Verma | Category: Attendance Review | Owner Name: Arjun Verma",
+      "status": "Active"
+    },
+    {
+      "title": "Attendance Education Class 10 Science Batch",
+      "description": "Learner Code: AEL-2026-0008 | Name: Meera Iyer | Category: Attendance Support | Owner Name: Meera Iyer",
+      "status": "Pending Review"
+    },
+    {
+      "title": "Attendance Education Semester Enrollment File",
+      "description": "Learner Code: AEL-2026-0009 | Name: Vivaan Joshi | Category: Attendance Operations | Owner Name: Vivaan Joshi",
+      "status": "Approved"
+    },
+    {
+      "title": "Attendance Education Scholarship Review List",
+      "description": "Learner Code: AEL-2026-0010 | Name: Sara Khan | Category: Attendance Service | Owner Name: Sara Khan",
+      "status": "In Progress"
+    }
+  ],
+  "transactions": [
+    {
+      "type": "Enroll Learner",
+      "amount": 100,
+      "note": "Enroll Learner for attendance management (education) with clear steps, ownership, and audit-ready status updates."
+    },
+    {
+      "type": "Record Attendance",
+      "amount": 200,
+      "note": "Record Attendance for attendance management (education) with clear steps, ownership, and audit-ready status updates."
+    },
+    {
+      "type": "Publish Academic Report",
+      "amount": 300,
+      "note": "Publish Academic Report for attendance management (education) with clear steps, ownership, and audit-ready status updates."
+    }
+  ],
+  "domainEntities": [
+    {
+      "name": "AttendanceEducationLearner",
+      "plural": "Attendance Education Learners",
+      "route": "/attendance-education-learners",
+      "seed": [
+        {
+          "learnerCode": "AEL-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Attendance Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "rollNo": "AEL-2026-0001",
+          "className": "Class 8-A",
+          "guardianName": "Aarav Sharma",
+          "title": "Attendance Education Semester Enrollment File"
+        },
+        {
+          "learnerCode": "AEL-2026-0002",
+          "name": "Diya Patel",
+          "category": "Attendance Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "rollNo": "AEL-2026-0002",
+          "className": "Class 9-B",
+          "guardianName": "Diya Patel",
+          "title": "Attendance Education Scholarship Review List"
+        },
+        {
+          "learnerCode": "AEL-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Attendance Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "rollNo": "AEL-2026-0003",
+          "className": "Batch 2026",
+          "guardianName": "Rohan Mehta",
+          "title": "Attendance Education Certificate Issue Queue"
+        },
+        {
+          "learnerCode": "AEL-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Attendance Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "rollNo": "AEL-2026-0004",
+          "className": "Grade 10-C",
+          "guardianName": "Ananya Rao",
+          "title": "Attendance Education Class 10 Science Batch"
+        },
+        {
+          "learnerCode": "AEL-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Attendance Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "rollNo": "AEL-2026-0005",
+          "className": "Class 8-A",
+          "guardianName": "Kabir Singh",
+          "title": "Attendance Education Semester Enrollment File"
+        },
+        {
+          "learnerCode": "AEL-2026-0006",
+          "name": "Isha Nair",
+          "category": "Attendance Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "rollNo": "AEL-2026-0006",
+          "className": "Class 9-B",
+          "guardianName": "Isha Nair",
+          "title": "Attendance Education Scholarship Review List"
+        },
+        {
+          "learnerCode": "AEL-2026-0007",
+          "name": "Arjun Verma",
+          "category": "Attendance Review",
+          "ownerName": "Arjun Verma",
+          "status": "Active",
+          "rollNo": "AEL-2026-0007",
+          "className": "Batch 2026",
+          "guardianName": "Arjun Verma",
+          "title": "Attendance Education Certificate Issue Queue"
+        },
+        {
+          "learnerCode": "AEL-2026-0008",
+          "name": "Meera Iyer",
+          "category": "Attendance Support",
+          "ownerName": "Meera Iyer",
+          "status": "Pending Review",
+          "rollNo": "AEL-2026-0008",
+          "className": "Grade 10-C",
+          "guardianName": "Meera Iyer",
+          "title": "Attendance Education Class 10 Science Batch"
+        },
+        {
+          "learnerCode": "AEL-2026-0009",
+          "name": "Vivaan Joshi",
+          "category": "Attendance Operations",
+          "ownerName": "Vivaan Joshi",
+          "status": "Approved",
+          "rollNo": "AEL-2026-0009",
+          "className": "Class 8-A",
+          "guardianName": "Vivaan Joshi",
+          "title": "Attendance Education Semester Enrollment File"
+        },
+        {
+          "learnerCode": "AEL-2026-0010",
+          "name": "Sara Khan",
+          "category": "Attendance Service",
+          "ownerName": "Sara Khan",
+          "status": "In Progress",
+          "rollNo": "AEL-2026-0010",
+          "className": "Class 9-B",
+          "guardianName": "Sara Khan",
+          "title": "Attendance Education Scholarship Review List"
+        }
+      ]
+    },
+    {
+      "name": "AttendanceEducationInstructor",
+      "plural": "Attendance Education Instructors",
+      "route": "/attendance-education-instructors",
+      "seed": [
+        {
+          "instructorCode": "AEI-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Attendance Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "employeeNo": "AEI-2026-0001",
+          "subject": "Northstar Operations Attendance Education Instructor",
+          "department": "Attendance Operations",
+          "title": "Attendance Education Semester Enrollment File"
+        },
+        {
+          "instructorCode": "AEI-2026-0002",
+          "name": "Diya Patel",
+          "category": "Attendance Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "employeeNo": "AEI-2026-0002",
+          "subject": "Greenfield Services Attendance Education Instructor",
+          "department": "Attendance Service",
+          "title": "Attendance Education Scholarship Review List"
+        },
+        {
+          "instructorCode": "AEI-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Attendance Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "employeeNo": "AEI-2026-0003",
+          "subject": "BluePeak Solutions Attendance Education Instructor",
+          "department": "Attendance Review",
+          "title": "Attendance Education Certificate Issue Queue"
+        },
+        {
+          "instructorCode": "AEI-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Attendance Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "employeeNo": "AEI-2026-0004",
+          "subject": "MetroCare Group Attendance Education Instructor",
+          "department": "Attendance Support",
+          "title": "Attendance Education Class 10 Science Batch"
+        },
+        {
+          "instructorCode": "AEI-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Attendance Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "employeeNo": "AEI-2026-0005",
+          "subject": "Sunrise Associates Attendance Education Instructor",
+          "department": "Attendance Operations",
+          "title": "Attendance Education Semester Enrollment File"
+        },
+        {
+          "instructorCode": "AEI-2026-0006",
+          "name": "Isha Nair",
+          "category": "Attendance Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "employeeNo": "AEI-2026-0006",
+          "subject": "Vertex Admin Office Attendance Education Instructor",
+          "department": "Attendance Service",
+          "title": "Attendance Education Scholarship Review List"
+        }
+      ]
+    },
+    {
+      "name": "AttendanceEducationCourseBatch",
+      "plural": "Attendance Education Course Batches",
+      "route": "/attendance-education-course-batches",
+      "seed": [
+        {
+          "courseBatchCode": "AECB-2026-0001",
+          "name": "Class 8-A",
+          "category": "Attendance Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "batchCode": "AECB-2026-0001",
+          "courseName": "Aarav Sharma",
+          "schedule": "Northstar Operations Attendance Education Course Batche 1",
+          "title": "Attendance Education Semester Enrollment File"
+        },
+        {
+          "courseBatchCode": "AECB-2026-0002",
+          "name": "Class 9-B",
+          "category": "Attendance Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "batchCode": "AECB-2026-0002",
+          "courseName": "Diya Patel",
+          "schedule": "Greenfield Services Attendance Education Course Batche 2",
+          "title": "Attendance Education Scholarship Review List"
+        },
+        {
+          "courseBatchCode": "AECB-2026-0003",
+          "name": "Batch 2026",
+          "category": "Attendance Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "batchCode": "AECB-2026-0003",
+          "courseName": "Rohan Mehta",
+          "schedule": "BluePeak Solutions Attendance Education Course Batche 3",
+          "title": "Attendance Education Certificate Issue Queue"
+        },
+        {
+          "courseBatchCode": "AECB-2026-0004",
+          "name": "Grade 10-C",
+          "category": "Attendance Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "batchCode": "AECB-2026-0004",
+          "courseName": "Ananya Rao",
+          "schedule": "MetroCare Group Attendance Education Course Batche 4",
+          "title": "Attendance Education Class 10 Science Batch"
+        },
+        {
+          "courseBatchCode": "AECB-2026-0005",
+          "name": "Class 8-A",
+          "category": "Attendance Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "batchCode": "AECB-2026-0005",
+          "courseName": "Kabir Singh",
+          "schedule": "Sunrise Associates Attendance Education Course Batche 5",
+          "title": "Attendance Education Semester Enrollment File"
+        },
+        {
+          "courseBatchCode": "AECB-2026-0006",
+          "name": "Class 9-B",
+          "category": "Attendance Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "batchCode": "AECB-2026-0006",
+          "courseName": "Isha Nair",
+          "schedule": "Vertex Admin Office Attendance Education Course Batche 6",
+          "title": "Attendance Education Scholarship Review List"
+        }
+      ]
+    },
+    {
+      "name": "AttendanceEducationAssessment",
+      "plural": "Attendance Education Assessments",
+      "route": "/attendance-education-assessments",
+      "seed": [
+        {
+          "assessmentCode": "AEA-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Attendance Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "assessmentNo": "AEA-2026-0001",
+          "assessmentType": "Attendance Operations",
+          "marks": "Northstar Operations Attendance Education Assessment 1",
+          "title": "Attendance Education Semester Enrollment File"
+        },
+        {
+          "assessmentCode": "AEA-2026-0002",
+          "name": "Diya Patel",
+          "category": "Attendance Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "assessmentNo": "AEA-2026-0002",
+          "assessmentType": "Attendance Service",
+          "marks": "Greenfield Services Attendance Education Assessment 2",
+          "title": "Attendance Education Scholarship Review List"
+        },
+        {
+          "assessmentCode": "AEA-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Attendance Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "assessmentNo": "AEA-2026-0003",
+          "assessmentType": "Attendance Review",
+          "marks": "BluePeak Solutions Attendance Education Assessment 3",
+          "title": "Attendance Education Certificate Issue Queue"
+        },
+        {
+          "assessmentCode": "AEA-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Attendance Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "assessmentNo": "AEA-2026-0004",
+          "assessmentType": "Attendance Support",
+          "marks": "MetroCare Group Attendance Education Assessment 4",
+          "title": "Attendance Education Class 10 Science Batch"
+        },
+        {
+          "assessmentCode": "AEA-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Attendance Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "assessmentNo": "AEA-2026-0005",
+          "assessmentType": "Attendance Operations",
+          "marks": "Sunrise Associates Attendance Education Assessment 5",
+          "title": "Attendance Education Semester Enrollment File"
+        },
+        {
+          "assessmentCode": "AEA-2026-0006",
+          "name": "Isha Nair",
+          "category": "Attendance Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "assessmentNo": "AEA-2026-0006",
+          "assessmentType": "Attendance Service",
+          "marks": "Vertex Admin Office Attendance Education Assessment 6",
+          "title": "Attendance Education Scholarship Review List"
+        }
+      ]
+    },
+    {
+      "name": "AttendanceEducationFeeLedger",
+      "plural": "Attendance Education Fee Ledgers",
+      "route": "/attendance-education-fee-ledgers",
+      "seed": [
+        {
+          "feeLedgerCode": "AEFL-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Attendance Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "receiptNo": "AEFL-2026-0001",
+          "amount": 1250,
+          "paymentStatus": "Active",
+          "title": "Attendance Education Semester Enrollment File"
+        },
+        {
+          "feeLedgerCode": "AEFL-2026-0002",
+          "name": "Diya Patel",
+          "category": "Attendance Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "receiptNo": "AEFL-2026-0002",
+          "amount": 2500,
+          "paymentStatus": "Pending Review",
+          "title": "Attendance Education Scholarship Review List"
+        },
+        {
+          "feeLedgerCode": "AEFL-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Attendance Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "receiptNo": "AEFL-2026-0003",
+          "amount": 3750,
+          "paymentStatus": "Approved",
+          "title": "Attendance Education Certificate Issue Queue"
+        },
+        {
+          "feeLedgerCode": "AEFL-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Attendance Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "receiptNo": "AEFL-2026-0004",
+          "amount": 5000,
+          "paymentStatus": "In Progress",
+          "title": "Attendance Education Class 10 Science Batch"
+        },
+        {
+          "feeLedgerCode": "AEFL-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Attendance Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "receiptNo": "AEFL-2026-0005",
+          "amount": 6250,
+          "paymentStatus": "Closed",
+          "title": "Attendance Education Semester Enrollment File"
+        },
+        {
+          "feeLedgerCode": "AEFL-2026-0006",
+          "name": "Isha Nair",
+          "category": "Attendance Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "receiptNo": "AEFL-2026-0006",
+          "amount": 7500,
+          "paymentStatus": "Escalated",
+          "title": "Attendance Education Scholarship Review List"
+        }
+      ]
+    }
+  ]
+}

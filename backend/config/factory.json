@@ -1,0 +1,30 @@
+{
+  "projectName": "attendance-management-education-system",
+  "template": "management",
+  "projectCategory": {
+    "id": "web",
+    "displayName": "Web Application",
+    "description": "Browser-based projects with frontend, backend APIs, database, Docker, documentation, and screenshots."
+  },
+  "stack": {
+    "id": "html-csharp",
+    "displayName": "HTML + Tailwind + ASP.NET Core",
+    "frontend": "html-tailwind",
+    "frontendDisplayName": "HTML + Tailwind",
+    "backend": "aspnet-core",
+    "starter": "html-csharp-starter",
+    "status": "implemented"
+  },
+  "database": {
+    "id": "sqlite",
+    "displayName": "SQLite",
+    "typeormType": "sqlite",
+    "driverPackage": "sqlite3",
+    "dockerService": null,
+    "dockerImage": null,
+    "defaultPort": 0,
+    "hostPort": 0,
+    "status": "implemented"
+  },
+  "generatedAt": "2026-04-27T01:56:30.606Z"
+}
